@@ -1046,3 +1046,54 @@ html>body.light select option:checked{
   background-color:#2563EB!important;color:#FFFFFF!important;
 }
 html>body.light select option:disabled{color:#94A3B8!important}
+
+/* Phase 3: mobile navigation, phone overflow, light mode outside Journal */
+@media(min-width:901px){.topbar .searchbox{display:flex!important;width:min(420px,34vw);height:40px;margin-left:auto}.topbar .actions{margin-left:0}}
+@media(max-width:900px){.topbar .searchbox{display:none!important}}
+html>body.light .card,html>body.light .modalbox,html>body.light .account-switcher,html>body.light .trades-card,html>body.light .analytics-panel{background:linear-gradient(180deg,#FFFFFF,#F7FAFD)!important;color:#14213A!important;border-color:#D4DEEB!important}
+html>body.light .account-mini-card,html>body.light .combined-card,html>body.light .payout-summary>div,html>body.light .payout-row,html>body.light .detail-grid>div,html>body.light .form-section,html>body.light .view-menu,html>body.light .account-grid>div,html>body.light .account-grid>label,html>body.light .combined-account-list button,html>body.light .chart-row,html>body.light .stats-list>div,html>body.light .stat-row,html>body.light .day-trade-row,html>body.light .activity-row,html>body.light .panel-empty,html>body.light .empty-state,html>body.light .bulk-bar{background:linear-gradient(180deg,#FFFFFF,#F1F6FC)!important;color:#14213A!important;border-color:#D4DEEB!important}
+html>body.light .account-mini-card b,html>body.light .payout-summary b,html>body.light .detail-grid b,html>body.light .account-grid b,html>body.light .stats-list b,html>body.light .kpi-value,html>body.light .risk-card b,html>body.light .analysis-kpi b,html>body.light .weekly-grid b{color:#14213A!important}
+html>body.light .account-mini-card small,html>body.light .payout-row small,html>body.light .detail-grid span,html>body.light .account-grid span,html>body.light .account-grid small,html>body.light .kpi-label,html>body.light .kpi-sub,html>body.light .risk-card span,html>body.light .risk-card small,html>body.light .muted,html>body.light .panel-sub{color:#5B6B82!important}
+html>body.light input,html>body.light select,html>body.light textarea{background:#FFFFFF!important;color:#14213A!important;border-color:#CBD8EA!important}
+html>body.light .trades-table th{background:#EAF0F8!important;color:#334155!important;border-color:#D4DEEB!important}
+html>body.light .trades-table td{background:#FFFFFF!important;color:#14213A!important;border-color:#E2E8F0!important}
+html>body.light .trades-table tr.selected-row td{background:#DBEAFE!important}
+html>body.light .calendar .day{background:#F1F5F9!important;color:#334155!important;border-color:#D4DEEB!important}
+html>body.light .calendar .day.win{background:#BBF7D0!important;color:#14532D!important}
+html>body.light .calendar .day.loss{background:#FECACA!important;color:#7F1D1D!important}
+html>body.light .calendar .day.breakeven{background:#FEF3C7!important;color:#78350F!important}
+html>body.light .calendar .day.blank{background:transparent!important;border-color:transparent!important}
+html>body.light .segmented,html>body.light .journal-tabs{background:#E8EEF7!important;border-color:#D4DEEB!important}
+html>body.light .segmented button,html>body.light .journal-tabs button{color:#475569!important}
+html>body.light .segmented button.active,html>body.light .journal-tabs button.active{background:linear-gradient(90deg,#2563EB,#7C3AED)!important;color:#FFFFFF!important}
+html>body.light button:not(.primary):not(.quick):not(.active-btn){color:#14213A}
+html>body.light .danger-btn{color:#B91C1C!important;background:#FEF2F2!important;border-color:#FECACA!important}
+html>body.light .green{color:#15803D!important}html>body.light .red{color:#DC2626!important}
+@media(max-width:760px){
+ .kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .dash-grid,.section-grid,.analysis-grid,.analysis-calendar-grid{grid-template-columns:1fr!important}
+ .topbar{gap:8px!important;padding:10px 12px!important}
+ .title-wrap{min-width:0!important;flex:1 1 auto}.title-wrap h2{font-size:17px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .header-mascot,.streak-pill,.clock-pill{display:none!important}
+ .actions{gap:6px!important;flex:0 0 auto}.icon-btn{width:36px!important;min-width:36px!important;height:36px!important}
+ .trades-table-wrap{overflow-x:auto!important;-webkit-overflow-scrolling:touch}
+ .modalbox{width:calc(100vw - 20px)!important;max-width:calc(100vw - 20px)!important;max-height:calc(100dvh - 20px);overflow:auto}
+}
+@media(max-width:640px){
+ .sidebar{display:flex!important;position:fixed!important;inset:auto 0 0 0!important;width:100%!important;height:72px!important;min-height:72px!important;padding:8px 10px calc(8px + env(safe-area-inset-bottom))!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;border-right:0!important;border-top:1px solid #26262A!important;z-index:50!important;overflow:visible!important}
+ body.light .sidebar{background:#FFFFFF!important;border-top-color:#D4DEEB!important}
+ .sidebar .brand,.sidebar .profile-card,.sidebar .sidecard{display:none!important}
+ .sidebar nav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important;width:100%!important;margin:0!important}
+ .sidebar nav button{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:3px!important;width:100%!important;min-width:0!important;height:54px!important;padding:6px 2px!important;font-size:10px!important;line-height:1.1!important}
+ .sidebar nav button span:not(.nav-icon){display:block!important;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .sidebar .nav-badge{position:absolute!important}
+ main{margin-left:0!important;padding:0 0 92px!important;width:100%!important}
+ #app{padding:14px 12px 28px!important}
+ .kpi-grid,.risk-grid{grid-template-columns:1fr 1fr!important;gap:10px!important}
+ .kpi-card,.risk-card{min-height:92px!important;padding:14px!important}.kpi-value,.risk-card b{font-size:20px!important}
+ .account-grid{grid-template-columns:1fr!important}
+ .calendar{grid-template-columns:repeat(7,minmax(38px,1fr)) 54px!important;overflow-x:auto!important}
+ .analysis-kpis{grid-template-columns:1fr 1fr!important}
+ .stats-strip{grid-template-columns:1fr 1fr!important}
+}
+@media(max-width:420px){.kpi-grid,.risk-grid,.analysis-kpis{grid-template-columns:1fr!important}.title-wrap p{display:none!important}}
