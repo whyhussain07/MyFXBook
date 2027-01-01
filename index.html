@@ -862,6 +862,166 @@ body.light ::selection{background:#BFDBFE;color:#172B4D}
 body.light *{scrollbar-color:#A8BCD4 transparent}
 body.light .weekly-grid b.green{color:#15803D}
 body.light .weekly-grid b.red{color:#DC2626}
+
+
+/* FINAL Journal light overrides: highest specificity, last in cascade.
+   Fixes live light mode where unscoped dark base rules (account cards,
+   tab bar, reminder, weekly tiles, linked/screenshot, header) won over
+   the earlier body.light block. Dark premium rules are untouched. */
+html>body.light{
+  background:linear-gradient(145deg,#F4F7FB 0%,#EAF0F7 54%,#EEF4F8 100%)!important;
+  color:#14213A!important;
+}
+html>body.light main{background:transparent!important;color:#14213A!important}
+html>body.light .sidebar{
+  background:linear-gradient(180deg,#FFFFFF 0%,#F3F7FD 58%,#EEF3FB 100%)!important;
+  border-right:1px solid #CBD8EA!important;color:#14213A!important;
+}
+/* Header */
+html>body.light .topbar{
+  background:rgba(255,255,255,.94)!important;border-bottom:1px solid #D4DEEB!important;
+  color:#14213A!important;box-shadow:0 8px 28px rgba(30,58,95,.06)!important;
+}
+html>body.light .title-wrap h2{color:#14213A!important;background:none!important;-webkit-text-fill-color:#14213A!important}
+html>body.light .title-wrap p{color:#64748B!important}
+html>body.light .topbar .icon-btn,html>body.light .topbar .streak-pill,html>body.light .topbar .clock-pill,html>body.light .topbar .header-avatar{
+  background:#FFFFFF!important;border:1px solid #CBD8EA!important;color:#334155!important;
+}
+html>body.light .topbar .streak-pill{background:#FFFBEB!important;border-color:#FCD34D!important;color:#B45309!important}
+html>body.light .topbar .icon-btn.quick{
+  background:linear-gradient(135deg,#0EA5E9,#2563EB 55%,#7C3AED)!important;
+  border-color:#2563EB!important;color:#FFFFFF!important;
+}
+html>body.light .topbar .searchbox{background:#FFFFFF!important;border:1px solid #CBD8EA!important;color:#64748B!important}
+html>body.light .topbar .searchbox input{background:transparent!important;color:#14213A!important}
+html>body.light #notifCount{color:#2563EB!important}
+/* Account switcher, combined card, selected balance */
+html>body.light .account-switcher,html>body.light .card{
+  background:linear-gradient(155deg,#FFFFFF 0%,#FBFCFE 58%,#F4F8FD 100%)!important;
+  border:1px solid #D4DEEB!important;color:#14213A!important;
+}
+html>body.light .account-switcher .card-head h3,html>body.light .card-head h3{color:#14213A!important}
+html>body.light .account-switcher .card-head p,html>body.light .card-head p{color:#5B6B82!important}
+html>body.light .account-selector{color:#52647C!important}
+html>body.light .account-selector select{
+  background:#FFFFFF!important;border:1px solid #C3D2E6!important;color:#14213A!important;
+}
+html>body.light .account-mini-card{
+  background:linear-gradient(150deg,#FFFFFF,#F2F7FE)!important;
+  border:1px solid #D4DEEB!important;color:#14213A!important;
+}
+html>body.light .account-mini-card span{color:#52647C!important}
+html>body.light .account-mini-card b{color:#14213A!important}
+html>body.light .account-mini-card small{color:#5B6B82!important}
+html>body.light .account-mini-card.active{
+  background:linear-gradient(150deg,#DBEAFE,#EFF6FF 52%,#EDE9FE)!important;
+  border:1px solid #60A5FA!important;color:#14213A!important;
+}
+html>body.light .account-mini-card.active span{color:#1E40AF!important}
+html>body.light .account-mini-card.active b{color:#14213A!important}
+html>body.light .account-mini-card.active small{color:#3D5478!important}
+html>body.light .account-mini-card.combined-card{
+  background:linear-gradient(150deg,#FFFFFF,#F0FDF4)!important;
+  border:1px solid #BBF7D0!important;color:#14213A!important;
+}
+html>body.light .account-mini-card.combined-card.active{
+  background:linear-gradient(150deg,#DCFCE7,#ECFDF5 48%,#E0F2FE)!important;
+  border:1px solid #4ADE80!important;color:#14213A!important;
+}
+html>body.light .account-mini-card.combined-card.active span{color:#166534!important}
+html>body.light .account-mini-card.combined-card.active b{color:#14213A!important}
+html>body.light .account-mini-card.combined-card.active small{color:#3F6212!important}
+html>body.light .combined-account-list button{
+  background:#F8FAFD!important;border:1px solid #D4DEEB!important;color:#14213A!important;
+}
+html>body.light .combined-account-list span,html>body.light .combined-account-list small{color:#5B6B82!important}
+html>body.light .account-chip{background:#E0F2FE!important;border:1px solid #7DD3FC!important;color:#075985!important}
+/* Journal tab bar */
+html>body.light .segmented,html>body.light .journal-tabs{
+  background:linear-gradient(145deg,#E8EEF7,#EEF2F8)!important;
+  border:1px solid #CBD8EA!important;color:#5B6B82!important;
+}
+html>body.light .segmented button,html>body.light .journal-tabs button{
+  background:transparent!important;border:0!important;color:#5B6B82!important;box-shadow:none!important;
+}
+html>body.light .segmented button.active,html>body.light .journal-tabs button.active{
+  background:linear-gradient(135deg,#0EA5E9,#2563EB 58%,#7C3AED)!important;color:#FFFFFF!important;
+}
+/* Reminder */
+html>body.light .reminder-card{
+  background:linear-gradient(135deg,#FFFFFF,#FFFBEB 58%,#FFF7ED)!important;
+  border:1px solid #F5D48A!important;color:#14213A!important;
+}
+html>body.light .reminder-card h3{color:#14213A!important}
+html>body.light .reminder-card p,html>body.light .reminder-card label{color:#5B6B82!important}
+html>body.light .reminder-card input{
+  background:#FFFFFF!important;border:1px solid #C3D2E6!important;color:#14213A!important;
+}
+html>body.light .reminder-toggle{color:#334155!important}
+html>body.light .journal-reminder{
+  background:linear-gradient(135deg,#FFFBEB,#FEF3C7 58%,#FFEDD5)!important;
+  border:1px solid #F59E0B!important;color:#7C4A03!important;
+}
+html>body.light .journal-reminder b{color:#713F12!important}
+html>body.light .journal-reminder span{color:#92400E!important}
+/* Journal editors */
+html>body.light .editor-card textarea{
+  background:#FCFDFE!important;border:1px solid #C3D2E6!important;color:#14213A!important;
+}
+html>body.light .pill{background:#EFF6FF!important;border:1px solid #BFDBFE!important;color:#1E40AF!important}
+html>body.light .checklist label{
+  background:linear-gradient(145deg,#FFFFFF,#F4F8FD)!important;
+  border:1px solid #D4DEEB!important;color:#24344E!important;
+}
+/* Weekly tiles */
+html>body.light .weekly-card{
+  background:linear-gradient(155deg,#FFFFFF,#F7FAFF 58%,#F5F0FF)!important;
+  border:1px solid #D4DEEB!important;color:#14213A!important;
+}
+html>body.light .weekly-grid>div{
+  background:linear-gradient(155deg,rgba(var(--tile-rgb,37,99,235),.10),#FFFFFF 72%)!important;
+  border:1px solid rgba(var(--tile-rgb,37,99,235),.34)!important;color:#14213A!important;
+}
+html>body.light .weekly-grid span{color:#52647C!important}
+html>body.light .weekly-grid b{color:#14213A!important}
+html>body.light .weekly-grid b.green{color:#15803D!important}
+html>body.light .weekly-grid b.red{color:#DC2626!important}
+html>body.light .weekly-grid small{color:#64748B!important}
+html>body.light .weekly-preview{
+  background:linear-gradient(155deg,#F8FAFD,#EFF6FF)!important;
+  border:1px solid #CBD8EA!important;color:#334155!important;
+}
+/* Linked trades */
+html>body.light .linked-trade-card{
+  background:linear-gradient(145deg,#FFFFFF,#F4F8FD)!important;
+  border:1px solid #D4DEEB!important;color:#14213A!important;
+}
+html>body.light .linked-shots{background:#E2E8F0!important;border:1px solid #CBD5E1!important}
+html>body.light .linked-no-shot{
+  background:linear-gradient(145deg,#F1F5F9,#E8EEF7)!important;
+  border:1px dashed #A8BCD4!important;color:#64748B!important;
+}
+html>body.light .linked-trade-main b{color:#14213A!important}
+html>body.light .linked-trade-main small{color:#5B6B82!important}
+html>body.light .linked-trade-card strong.green{color:#15803D!important}
+html>body.light .linked-trade-card strong.red{color:#DC2626!important}
+/* Screenshot gallery */
+html>body.light .gallery-card{
+  background:linear-gradient(155deg,#FFFFFF,#F7FAFF 58%,#EEFDF7)!important;
+  border:1px solid #D4DEEB!important;color:#14213A!important;
+}
+html>body.light .screenshot-gallery button{
+  background:#FFFFFF!important;border:1px solid #D4DEEB!important;color:#14213A!important;
+}
+html>body.light .screenshot-gallery span{
+  background:linear-gradient(180deg,#FFFFFF,#F4F8FD)!important;color:#14213A!important;
+}
+html>body.light .screenshot-gallery b{color:#14213A!important}
+html>body.light .screenshot-gallery small{color:#5B6B82!important}
+html>body.light .panel-empty,html>body.light .empty-state{
+  background:linear-gradient(155deg,#F8FAFD,#EFF6FF)!important;
+  border:1px dashed #A8BCD4!important;color:#52647C!important;
+}
 </style></head>
 <body class="dark">
 <aside class="sidebar">
