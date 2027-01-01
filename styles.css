@@ -223,3 +223,40 @@ body{background:#000}.sidebar{background:#000;border-right-color:#171719;width:5
 @media(max-width:1100px){.weekly-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.payout-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.weekly-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.payout-row{grid-template-columns:1fr auto}.payout-row button{width:100%}.chart-row{grid-template-columns:1fr auto}.chart-row .chart-track{grid-column:1/-1;order:3}.reminder-card>*{width:100%}.account-head-actions{justify-content:flex-start}}
 @media(max-width:460px){.weekly-grid,.payout-summary{grid-template-columns:1fr}}
+
+
+/* Strong calendar profit and loss colors */
+.calendar .day{transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
+.calendar .day.win{color:#ECFDF5}
+.calendar .day.loss{color:#FEF2F2}
+.calendar .day.win.heat-1{background:linear-gradient(160deg,rgba(34,197,94,.34),rgba(21,128,61,.22));border-color:rgba(74,222,128,.62);box-shadow:inset 0 0 0 1px rgba(74,222,128,.12)}
+.calendar .day.win.heat-2{background:linear-gradient(160deg,rgba(34,197,94,.52),rgba(22,163,74,.34));border-color:rgba(74,222,128,.82);box-shadow:inset 0 0 18px rgba(34,197,94,.18)}
+.calendar .day.win.heat-3{background:linear-gradient(160deg,rgba(34,197,94,.72),rgba(21,128,61,.52));border-color:#4ADE80;box-shadow:inset 0 0 22px rgba(34,197,94,.28),0 0 12px rgba(34,197,94,.16)}
+.calendar .day.win.heat-4{background:linear-gradient(160deg,#22C55E,#15803D);border-color:#86EFAC;box-shadow:inset 0 0 24px rgba(187,247,208,.22),0 0 16px rgba(34,197,94,.34)}
+.calendar .day.loss.heat-1{background:linear-gradient(160deg,rgba(239,68,68,.34),rgba(185,28,28,.22));border-color:rgba(248,113,113,.62);box-shadow:inset 0 0 0 1px rgba(248,113,113,.12)}
+.calendar .day.loss.heat-2{background:linear-gradient(160deg,rgba(239,68,68,.52),rgba(220,38,38,.34));border-color:rgba(248,113,113,.82);box-shadow:inset 0 0 18px rgba(239,68,68,.18)}
+.calendar .day.loss.heat-3{background:linear-gradient(160deg,rgba(239,68,68,.72),rgba(185,28,28,.52));border-color:#F87171;box-shadow:inset 0 0 22px rgba(239,68,68,.28),0 0 12px rgba(239,68,68,.16)}
+.calendar .day.loss.heat-4{background:linear-gradient(160deg,#EF4444,#991B1B);border-color:#FCA5A5;box-shadow:inset 0 0 24px rgba(254,202,202,.2),0 0 16px rgba(239,68,68,.34)}
+.calendar .day.breakeven{background:linear-gradient(160deg,rgba(245,158,11,.42),rgba(180,83,9,.26));border-color:rgba(251,191,36,.78);color:#FFFBEB}
+.calendar .day.flat{background:#151517;border-color:#242426;color:#A7A7AE}
+.calendar .day.win p,.calendar .day.loss p,.calendar .day.breakeven p{color:#fff;font-weight:900;text-shadow:0 1px 8px rgba(0,0,0,.42)}
+.calendar .day.win>b,.calendar .day.loss>b,.calendar .day.breakeven>b{color:#fff}
+.calendar .day .day-trade-count{display:block;margin-top:2px;font-size:8px;font-weight:800;letter-spacing:.03em;opacity:.86}
+.calendar .day:hover{transform:translateY(-1px)}
+.calendar .day.selected{outline:2px solid #fff;outline-offset:-3px}
+.calendar .day.today{outline:2px solid #38BDF8;outline-offset:-2px}
+.calendar .day.today.selected{outline-color:#fff;box-shadow:0 0 0 2px #38BDF8 inset}
+.calendar-legend{flex-wrap:wrap;gap:12px}
+.calendar-legend i{width:12px;height:12px;border-radius:4px;vertical-align:-2px}
+.legend-profit-strong{background:linear-gradient(160deg,#22C55E,#15803D)}
+.legend-profit{background:rgba(34,197,94,.48)}
+.legend-loss{background:rgba(239,68,68,.48)}
+.legend-loss-strong{background:linear-gradient(160deg,#EF4444,#991B1B)}
+.legend-flat{background:#2A2A2E;border:1px solid #3A3A3F}
+
+/* Trade grades */
+.grade-badge{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;padding:0 7px;border-radius:999px;font-size:11px;font-weight:900;line-height:1;vertical-align:middle;border:1px solid transparent}
+.grade-a{background:rgba(34,197,94,.2);border-color:rgba(74,222,128,.72);color:#4ADE80;box-shadow:0 0 10px rgba(34,197,94,.16)}
+.grade-b{background:rgba(245,158,11,.18);border-color:rgba(251,191,36,.68);color:#FBBF24}
+.grade-c{background:rgba(239,68,68,.2);border-color:rgba(248,113,113,.72);color:#F87171;box-shadow:0 0 10px rgba(239,68,68,.14)}
+.grade-row .grade-badge{margin-right:4px}

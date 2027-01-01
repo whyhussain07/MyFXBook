@@ -6,14 +6,14 @@ Four sections only, all synced from the same trade and journal data:
 Dashboard, Trades, Journal, Performance Analytics.
 
 Trades can carry a named Model or stay as No Model.
-Add Trade form is grouped clean: date auto today, pair, direction, lot size, session, Model, entry, Stop Loss, Take Profit, Actual SL, Actual TP, Risk $, auto Net Result after commission, emotion, Rules Followed, revenge urge, mistakes, notes and screenshots.
+Add Trade form is grouped clean: date auto today, pair, direction, lot size, session, Model, entry, Stop Loss, Take Profit, Actual SL, Actual TP, Risk $, auto Net Result after commission, emotion, Rules Followed, revenge urge, Trade Grade A B or C, mistakes, notes and screenshots.
 Add, edit, delete or import a trade and every section updates together.
 Commission is calculated automatically at $7.06 per lot, so 0.17 lot costs $1.20. It is deducted from the stored net Result, which flows into Dashboard balance and equity and Performance Analytics. Trade Detail shows Gross Result, Commission and Net Result.
 Data saves in browser localStorage. Export CSV or JSON backup from Trades.
 
 Dashboard shows today P&L, daily loss limit left, rule breaks, account balance and drawdown left, with a daily stop warning after the configured number of losing trades.
 Journal linked trades show screenshot thumbnails. Trade Detail is clean with result, R, model, emotion, mistakes, notes and enlargeable screenshots.
-Performance Analytics includes Model Performance and Emotion Performance.
+Performance Analytics includes Model Performance, Emotion Performance and Grade Performance. Calendar profit and loss colors are stronger and scale with the size of the day, on both Dashboard and Performance Analytics. Trade Grade A means best execution, B average and C poor execution; it shows in Dashboard activity, Trades, Journal linked trades, trade detail, Analytics day trades, CSV and PDF report.
 Backup exports one JSON file with trades, screenshots, journal, checklist and account settings. Restore validates the file and asks before replacing local data.
 A one time cleanup removes the earlier sample trade from local data so Dashboard, Trades, Journal and Performance Analytics start clean together.
 
@@ -25,6 +25,6 @@ Then open localhost port 8000 in browser.
 Upload index.html styles.css app.js README.md to repo.
 Settings, Pages, branch main, folder root, save.
 
-Improvements added: payout tracker with received payouts synced into balance, equity, free margin and drawdown; account reset for values only or full reset; daily journal reminder with time, in app banner and optional browser notification; Model win rate chart; mistake frequency chart; session performance; risk per trade warning against max risk, balance percent, daily loss left and drawdown left; screenshot gallery across all trades; weekly review summary with insert into weekly journal; downloadable PDF report with account, performance, weekly review, Model, session, mistakes, payouts and recent trades.
+Improvements added: payout tracker with received payouts synced into balance, equity, free margin and drawdown; account reset for values only or full reset; daily journal reminder with time, in app banner and optional browser notification; Model win rate chart; mistake frequency chart; session performance; risk per trade warning against max risk, balance percent, daily loss left and drawdown left; screenshot gallery across all trades; weekly review summary with insert into weekly journal; downloadable PDF report with account, performance, weekly review, Model, grade, session, mistakes, payouts and recent trades.
 
 Account loss limits: daily loss limit is 3% of the $6000 starting balance ($180). Max loss is 4% ($240), giving a $5760 drawdown floor.
