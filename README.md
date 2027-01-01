@@ -10,6 +10,12 @@ Add Trade form is grouped clean: date auto today, pair, direction, lot size, ses
 Add, edit, delete or import a trade and every section updates together.
 Data saves in browser localStorage. Export CSV or JSON backup from Trades.
 
+Dashboard shows today P&L, daily loss limit left, rule breaks, account balance and drawdown left, with a daily stop warning after the configured number of losing trades.
+Journal linked trades show screenshot thumbnails. Trade Detail is clean with result, R, model, emotion, mistakes, notes and enlargeable screenshots.
+Performance Analytics includes Model Performance and Emotion Performance.
+Backup exports one JSON file with trades, screenshots, journal, checklist and account settings. Restore validates the file and asks before replacing local data.
+A one time cleanup removes the earlier sample trade from local data so Dashboard, Trades, Journal and Performance Analytics start clean together.
+
 ## Run localhost
 Open this folder in terminal and run python3 -m http.server 8000
 Then open localhost port 8000 in browser.
