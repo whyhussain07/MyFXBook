@@ -649,6 +649,37 @@ body.dark .analytics-panel .chart-empty{display:flex;flex-direction:column;align
   .analytics-panel .bar-row{grid-template-columns:minmax(0,1fr) auto}
   .analytics-panel .bar-row .bar-track{grid-column:1/-1;order:3}
 }
+
+/* Analytics title top edge bars: high specificity override */
+body.dark .analytics-panel .panel-title,
+body.dark .analytics-subpanel .panel-title{
+  position:relative;
+  overflow:hidden;
+  isolation:isolate;
+  padding-top:13px;
+  border-color:rgba(var(--accent-rgb),.58);
+  background:linear-gradient(90deg,rgba(var(--accent-rgb),.36),rgba(var(--accent-2-rgb),.20) 58%,rgba(var(--accent-rgb),.08));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 10px 26px rgba(var(--accent-rgb),.14);
+}
+body.dark .analytics-panel .panel-title::before,
+body.dark .analytics-subpanel .panel-title::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  right:0;
+  height:6px;
+  z-index:2;
+  pointer-events:none;
+  background:linear-gradient(90deg,var(--accent) 0%,var(--accent-2) 62%,var(--accent) 100%);
+  box-shadow:0 2px 14px rgba(var(--accent-rgb),.72);
+}
+body.dark .analytics-panel .panel-title>span,
+body.dark .analytics-subpanel .panel-title>span{
+  position:relative;
+  z-index:1;
+}
+
 </style></head>
 <body class="dark">
 <aside class="sidebar">
@@ -1237,4 +1268,5 @@ $('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()})
 render();checkJournalReminder();setInterval(checkJournalReminder,60000);
 
 window.addEventListener('storage',e=>{if(e.key==='tradezillaFullV2'&&e.newValue){try{state=JSON.parse(e.newValue);normalizeState();selectedTrades=selectedTrades.filter(id=>state.trades.some(t=>t.id===id));render()}catch(_){}}});
+
 </script></body></html>
