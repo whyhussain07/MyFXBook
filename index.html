@@ -680,6 +680,188 @@ body.dark .analytics-subpanel .panel-title>span{
   z-index:1;
 }
 
+/* Journal day light mode: complete surface palette, dark premium untouched */
+body.light{
+  --page:#EDF2F8;--sidebar:#F8FAFD;--card:#FFFFFF;--card2:#F3F7FC;--border:#D4DEEB;
+  --primary:#2563EB;--primary-dark:#1D4ED8;--active:#E2ECFD;--text:#14213A;--muted:#5B6B82;--faint:#8292AA;
+  --green:#15803D;--red:#DC2626;--amber:#B45309;
+  background:
+    radial-gradient(820px 460px at 8% -8%,rgba(56,189,248,.16),transparent 62%),
+    radial-gradient(760px 480px at 96% 2%,rgba(167,139,250,.14),transparent 64%),
+    linear-gradient(145deg,#F4F7FB 0%,#EAF0F7 54%,#EEF4F8 100%);
+  background-attachment:fixed;color:var(--text);
+}
+body.light main{background:transparent;color:var(--text)}
+body.light .sidebar{
+  background:linear-gradient(180deg,#FFFFFF 0%,#F3F7FD 58%,#EEF3FB 100%);
+  border-right:1px solid #CBD8EA;
+  box-shadow:14px 0 38px rgba(30,58,95,.08),inset -1px 0 0 rgba(255,255,255,.85);
+}
+body.light .logo{color:#172B4D;filter:none}
+body.light .logo span{color:#2563EB}
+body.light .profile-card{
+  background:linear-gradient(145deg,#EAF2FF,#F3EEFF);
+  border:1px solid #C7D8F5;
+  box-shadow:0 8px 22px rgba(37,99,235,.14),inset 0 1px 0 #fff;
+}
+body.light .avatar{background:linear-gradient(145deg,#0EA5E9,#2563EB 55%,#7C3AED);color:#fff}
+body.light .online{box-shadow:0 0 0 3px #DCFCE7}
+body.light #nav button{color:#64748B;border:1px solid transparent;background:transparent}
+body.light #nav button:hover{background:#EAF2FF;color:#1D4ED8;border-color:#C7D8F5}
+body.light #nav button.active{
+  background:linear-gradient(145deg,#DBEAFE,#EDE9FE);color:#1D4ED8;border-color:#B9D2FA;
+  box-shadow:0 8px 20px rgba(37,99,235,.14),inset 0 1px 0 #fff;
+}
+body.light .nav-badge{background:#2563EB;color:#fff}
+body.light .topbar{
+  background:rgba(255,255,255,.92);border-bottom:1px solid #D4DEEB;
+  box-shadow:0 8px 28px rgba(30,58,95,.06);backdrop-filter:blur(16px) saturate(140%);
+}
+body.light .title-wrap h2{color:#14213A;background:none;-webkit-text-fill-color:currentColor}
+body.light .title-wrap p{color:#64748B}
+body.light .icon-btn,body.light .streak-pill,body.light .header-avatar{
+  background:#FFFFFF;border:1px solid #CBD8EA;color:#334155;
+  box-shadow:0 4px 14px rgba(30,58,95,.07),inset 0 1px 0 #fff;
+}
+body.light .icon-btn:hover,body.light .streak-pill:hover,body.light .header-avatar:hover{
+  background:#EFF6FF;border-color:#93C5FD;color:#1D4ED8;
+}
+body.light .icon-btn.quick{background:linear-gradient(135deg,#0EA5E9,#2563EB 55%,#7C3AED);border-color:#2563EB;color:#fff;box-shadow:0 10px 24px rgba(37,99,235,.26)}
+body.light .icon-btn.quick:hover{background:linear-gradient(135deg,#0284C7,#1D4ED8 55%,#6D28D9);color:#fff}
+body.light .streak-pill{color:#B45309;background:#FFFBEB;border-color:#FCD34D}
+body.light #notifCount{color:#2563EB}
+body.light .card{
+  background:linear-gradient(155deg,#FFFFFF 0%,#FBFCFE 58%,#F4F8FD 100%);
+  border:1px solid #D4DEEB;color:#14213A;
+  box-shadow:0 12px 32px rgba(30,58,95,.07),inset 0 1px 0 #fff;
+}
+body.light .card:hover{border-color:#B9D2FA}
+body.light .card-head h3,body.light .reminder-card h3,body.light .weekly-card h3,body.light .gallery-card h3{color:#14213A}
+body.light .card-head p,body.light .reminder-card p,body.light .muted{color:#5B6B82}
+body.light button{background:#FFFFFF;border-color:#CBD8EA;color:#24344E;box-shadow:0 3px 12px rgba(30,58,95,.05)}
+body.light button:hover{background:#EFF6FF;border-color:#93C5FD;color:#1D4ED8}
+body.light .primary,body.light .active-btn{
+  background:linear-gradient(135deg,#0EA5E9,#2563EB 55%,#7C3AED)!important;
+  border-color:#2563EB!important;color:#fff!important;
+  box-shadow:0 10px 24px rgba(37,99,235,.24),inset 0 1px 0 rgba(255,255,255,.35);
+}
+body.light .primary:hover,body.light .active-btn:hover{background:linear-gradient(135deg,#0284C7,#1D4ED8 55%,#6D28D9)!important;color:#fff!important}
+body.light .danger-btn{background:#FFF1F2;border-color:#FDA4AF;color:#BE123C}
+body.light .danger-btn:hover{background:#FFE4E6;border-color:#FB7185;color:#9F1239}
+body.light input,body.light select,body.light textarea{
+  background:#FFFFFF;border:1px solid #C3D2E6;color:#14213A;
+  box-shadow:inset 0 1px 2px rgba(30,58,95,.04);
+}
+body.light input::placeholder,body.light textarea::placeholder{color:#8A99B2}
+body.light input:focus,body.light select:focus,body.light textarea:focus{
+  border-color:#38BDF8;box-shadow:0 0 0 3px rgba(56,189,248,.20),0 8px 22px rgba(37,99,235,.08);outline:none;
+}
+body.light label,body.light .account-selector,body.light .reminder-card label{color:#52647C}
+body.light .pill{background:#EFF6FF;border:1px solid #BFDBFE;color:#1E40AF}
+body.light .account-selector select{background:#fff;color:#14213A}
+body.light .account-mini-card{
+  background:linear-gradient(150deg,#FFFFFF,#F2F7FE);border:1px solid #D4DEEB;color:#14213A;
+  box-shadow:0 8px 22px rgba(30,58,95,.06),inset 0 1px 0 #fff;
+}
+body.light .account-mini-card:hover{background:linear-gradient(150deg,#EFF6FF,#F5F0FF);border-color:#93C5FD;color:#14213A}
+body.light .account-mini-card span{color:#52647C}
+body.light .account-mini-card b{color:#14213A}
+body.light .account-mini-card small{color:#5B6B82}
+body.light .account-mini-card.active{
+  background:linear-gradient(150deg,#DBEAFE,#EFF6FF 52%,#EDE9FE);border-color:#60A5FA;color:#14213A;
+  box-shadow:0 12px 28px rgba(37,99,235,.16),inset 0 0 0 1px rgba(37,99,235,.18),inset 0 1px 0 #fff;
+}
+body.light .account-mini-card.combined-card.active{
+  background:linear-gradient(150deg,#DCFCE7,#ECFDF5 48%,#E0F2FE);border-color:#4ADE80;
+  box-shadow:0 12px 28px rgba(22,163,74,.14),inset 0 0 0 1px rgba(22,163,74,.16),inset 0 1px 0 #fff;
+}
+body.light .combined-account-list button{background:#F8FAFD;border:1px solid #D4DEEB;color:#14213A}
+body.light .combined-account-list span:last-child,body.light .combined-account-list small{color:#5B6B82}
+body.light .account-chip{background:#E0F2FE;border-color:#7DD3FC;color:#075985}
+body.light .reminder-card{
+  background:linear-gradient(135deg,#FFFFFF,#FFFBEB 58%,#FFF7ED);
+  border-color:#F5D48A;
+}
+body.light .reminder-toggle{color:#334155}
+body.light .reminder-toggle input,body.light .checklist input{accent-color:#2563EB}
+body.light .journal-reminder{
+  background:linear-gradient(135deg,#FFFBEB,#FEF3C7 58%,#FFEDD5);
+  border:1px solid #F59E0B;color:#7C4A03;
+  box-shadow:0 12px 30px rgba(217,119,6,.13),inset 0 1px 0 #fff;
+}
+body.light .journal-reminder b{color:#713F12}
+body.light .journal-reminder span{color:#92400E}
+body.light .segmented,body.light .journal-tabs{
+  background:linear-gradient(145deg,#E8EEF7,#EEF2F8);border:1px solid #CBD8EA;
+  box-shadow:inset 0 1px 3px rgba(30,58,95,.08);
+}
+body.light .segmented button,body.light .journal-tabs button{background:transparent;border:0;color:#5B6B82;box-shadow:none}
+body.light .segmented button:hover,body.light .journal-tabs button:hover{background:#FFFFFF;color:#1D4ED8}
+body.light .segmented button.active,body.light .journal-tabs button.active{
+  background:linear-gradient(135deg,#0EA5E9,#2563EB 58%,#7C3AED);color:#fff;
+  box-shadow:0 8px 20px rgba(37,99,235,.24),inset 0 1px 0 rgba(255,255,255,.35);
+}
+body.light .editor-card textarea{background:#FCFDFE;color:#14213A;border-color:#C3D2E6}
+body.light .weekly-card{background:linear-gradient(155deg,#FFFFFF,#F7FAFF 58%,#F5F0FF)}
+body.light .weekly-grid div{
+  --tile:#2563EB;--tile-rgb:37,99,235;
+  background:linear-gradient(155deg,rgba(var(--tile-rgb),.10),#FFFFFF 72%);
+  border:1px solid rgba(var(--tile-rgb),.34);color:#14213A;
+  box-shadow:inset 0 3px 0 rgba(var(--tile-rgb),.72),0 8px 20px rgba(30,58,95,.05);
+}
+body.light .weekly-grid div:nth-child(2){--tile:#0F766E;--tile-rgb:20,184,166}
+body.light .weekly-grid div:nth-child(3){--tile:#7C3AED;--tile-rgb:139,92,246}
+body.light .weekly-grid div:nth-child(4){--tile:#E11D48;--tile-rgb:244,63,94}
+body.light .weekly-grid div:nth-child(5){--tile:#B45309;--tile-rgb:245,158,11}
+body.light .weekly-grid div:nth-child(6){--tile:#15803D;--tile-rgb:34,197,94}
+body.light .weekly-grid span{color:#52647C}
+body.light .weekly-grid b{color:#14213A}
+body.light .weekly-grid small{color:#64748B}
+body.light .weekly-preview{
+  background:linear-gradient(155deg,#F8FAFD,#EFF6FF);border:1px solid #CBD8EA;color:#334155;
+  box-shadow:inset 0 1px 0 #fff;
+}
+body.light .linked-trade-card{
+  background:linear-gradient(145deg,#FFFFFF,#F4F8FD);border:1px solid #D4DEEB;color:#14213A;
+  box-shadow:0 8px 22px rgba(30,58,95,.06),inset 0 1px 0 #fff;
+}
+body.light .linked-trade-card:hover{
+  background:linear-gradient(145deg,#EFF6FF,#F5F0FF);border-color:#60A5FA;color:#14213A;
+  box-shadow:0 12px 28px rgba(37,99,235,.13),inset 0 1px 0 #fff;
+}
+body.light .linked-shots{background:#E2E8F0;border:1px solid #CBD5E1}
+body.light .linked-no-shot{
+  background:linear-gradient(145deg,#F1F5F9,#E8EEF7);border:1px dashed #A8BCD4;color:#64748B;
+}
+body.light .linked-trade-main b{color:#14213A}
+body.light .linked-trade-main small{color:#5B6B82}
+body.light .gallery-card{background:linear-gradient(155deg,#FFFFFF,#F7FAFF 58%,#EEFDF7)}
+body.light .screenshot-gallery button{
+  background:#FFFFFF;border:1px solid #D4DEEB;color:#14213A;
+  box-shadow:0 10px 26px rgba(30,58,95,.08);
+}
+body.light .screenshot-gallery button:hover{background:#EFF6FF;border-color:#60A5FA;color:#14213A}
+body.light .screenshot-gallery span{background:linear-gradient(180deg,#FFFFFF,#F4F8FD);color:#14213A}
+body.light .screenshot-gallery b{color:#14213A}
+body.light .screenshot-gallery small{color:#5B6B82}
+body.light .panel-empty,body.light .empty-state{
+  background:linear-gradient(155deg,#F8FAFD,#EFF6FF);border:1px dashed #A8BCD4;color:#52647C;
+}
+body.light .panel-empty span{color:#7C93B2}
+body.light .checklist label{
+  background:linear-gradient(145deg,#FFFFFF,#F4F8FD);border:1px solid #D4DEEB;color:#24344E;
+  box-shadow:0 6px 18px rgba(30,58,95,.05),inset 0 1px 0 #fff;
+}
+body.light .checklist label:hover{background:#EFF6FF;border-color:#93C5FD}
+body.light .grade-a{background:#DCFCE7;border-color:#4ADE80;color:#166534;box-shadow:none}
+body.light .grade-b{background:#FEF3C7;border-color:#FBBF24;color:#92400E}
+body.light .grade-c{background:#FFE4E6;border-color:#FB7185;color:#9F1239;box-shadow:none}
+body.light .green{color:#15803D}
+body.light .red{color:#DC2626}
+body.light ::selection{background:#BFDBFE;color:#172B4D}
+body.light *{scrollbar-color:#A8BCD4 transparent}
+body.light .weekly-grid b.green{color:#15803D}
+body.light .weekly-grid b.red{color:#DC2626}
 </style></head>
 <body class="dark">
 <aside class="sidebar">
