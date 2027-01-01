@@ -260,3 +260,26 @@ body{background:#000}.sidebar{background:#000;border-right-color:#171719;width:5
 .grade-b{background:rgba(245,158,11,.18);border-color:rgba(251,191,36,.68);color:#FBBF24}
 .grade-c{background:rgba(239,68,68,.2);border-color:rgba(248,113,113,.72);color:#F87171;box-shadow:0 0 10px rgba(239,68,68,.14)}
 .grade-row .grade-badge{margin-right:4px}
+
+/* Multiple accounts */
+.account-switcher{margin-bottom:16px}
+.account-switcher-actions{display:flex;align-items:end;gap:9px;flex-wrap:wrap;justify-content:flex-end}
+.account-selector{display:grid;gap:5px;font-size:11px;font-weight:800;color:#A7A7AE;text-transform:uppercase;letter-spacing:.06em}
+.account-selector select{min-height:40px;margin:0;min-width:220px}
+.account-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.account-mini-card{display:grid;gap:4px;text-align:left;height:auto;padding:14px;background:#141416;border:1px solid #242426;color:#F5F5F7}
+.account-mini-card span{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8E8E96}
+.account-mini-card b{font-size:22px;line-height:1.15}
+.account-mini-card small{color:#8E8E96;line-height:1.45}
+.account-mini-card.active{border-color:#0066FF;background:linear-gradient(160deg,rgba(0,102,255,.18),rgba(0,102,255,.05));box-shadow:0 0 0 1px rgba(0,102,255,.35) inset}
+.account-mini-card.combined-card.active{border-color:#22C55E;background:linear-gradient(160deg,rgba(34,197,94,.16),rgba(0,102,255,.06))}
+.combined-account-list{display:grid;gap:9px;margin-top:14px}
+.combined-account-list button{display:flex;justify-content:space-between;gap:14px;align-items:center;text-align:left;height:auto;padding:12px;background:#141416}
+.combined-account-list span:last-child{color:#8E8E96;font-size:12px;text-align:right}
+.combined-account-list small{display:block;color:#8E8E96;margin-top:3px}
+.account-chip{display:inline-flex;padding:4px 8px;border-radius:999px;background:rgba(0,102,255,.14);border:1px solid rgba(47,140,255,.45);color:#7DB7FF;font-size:11px;font-weight:800;white-space:nowrap}
+.account-default-check{display:flex;align-items:center;gap:9px;margin-top:14px;color:#C7C7CC;font-weight:650}
+.account-default-check input{width:auto;accent-color:#0066FF}
+.trades-actions .account-selector select{min-width:190px}
+.analysis-controls .account-selector select{min-width:210px}
+@media(max-width:760px){.account-switcher-actions,.account-selector,.account-selector select{width:100%}.account-switcher-actions button{flex:1}.combined-account-list button{display:grid}.combined-account-list span:last-child{text-align:left}}
