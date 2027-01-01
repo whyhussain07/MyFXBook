@@ -6,8 +6,9 @@ Four sections only, all synced from the same trade and journal data:
 Dashboard, Trades, Journal, Performance Analytics.
 
 Trades can carry a named Model or stay as No Model.
-Add Trade form is grouped clean: date auto today, pair, direction, lot size, session, Model, entry, Stop Loss, Take Profit, Actual SL, Actual TP, Risk $, auto Result, emotion, Rules Followed, revenge urge, mistakes, notes and screenshots.
+Add Trade form is grouped clean: date auto today, pair, direction, lot size, session, Model, entry, Stop Loss, Take Profit, Actual SL, Actual TP, Risk $, auto Net Result after commission, emotion, Rules Followed, revenge urge, mistakes, notes and screenshots.
 Add, edit, delete or import a trade and every section updates together.
+Commission is calculated automatically at $7.06 per lot, so 0.17 lot costs $1.20. It is deducted from the stored net Result, which flows into Dashboard balance and equity and Performance Analytics. Trade Detail shows Gross Result, Commission and Net Result.
 Data saves in browser localStorage. Export CSV or JSON backup from Trades.
 
 Dashboard shows today P&L, daily loss limit left, rule breaks, account balance and drawdown left, with a daily stop warning after the configured number of losing trades.
