@@ -26,3 +26,5 @@ Upload index.html styles.css app.js README.md to repo.
 Settings, Pages, branch main, folder root, save.
 
 Improvements added: payout tracker with received payouts synced into balance, equity, free margin and drawdown; account reset for values only or full reset; daily journal reminder with time, in app banner and optional browser notification; Model win rate chart; mistake frequency chart; session performance; risk per trade warning against max risk, balance percent, daily loss left and drawdown left; screenshot gallery across all trades; weekly review summary with insert into weekly journal; downloadable PDF report with account, performance, weekly review, Model, session, mistakes, payouts and recent trades.
+
+Account loss limits: daily loss limit is 3% of the $6000 starting balance ($180). Max loss is 4% ($240), giving a $5760 drawdown floor.
