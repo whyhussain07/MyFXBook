@@ -1022,6 +1022,33 @@ html>body.light .panel-empty,html>body.light .empty-state{
   background:linear-gradient(155deg,#F8FAFD,#EFF6FF)!important;
   border:1px dashed #A8BCD4!important;color:#52647C!important;
 }
+
+/* Native select dropdown options: never white text on a white popup.
+   The closed select inherits the theme text colour, but the native
+   option popup defaults to a white background unless option colours
+   and color-scheme are set explicitly for each theme. */
+select{color-scheme:light}
+select option,select optgroup{background-color:#FFFFFF;color:#14213A}
+select option:checked{background-color:#2563EB;color:#FFFFFF}
+select option:disabled{color:#94A3B8}
+html>body.dark{color-scheme:dark}
+html>body.dark select{color-scheme:dark!important}
+html>body.dark select option,html>body.dark select optgroup{
+  background-color:#141A2A!important;color:#F5F7FF!important;
+}
+html>body.dark select option:checked{
+  background-color:#2563EB!important;color:#FFFFFF!important;
+}
+html>body.dark select option:disabled{color:#8A94A8!important}
+html>body.light{color-scheme:light}
+html>body.light select{color-scheme:light!important}
+html>body.light select option,html>body.light select optgroup{
+  background-color:#FFFFFF!important;color:#14213A!important;
+}
+html>body.light select option:checked{
+  background-color:#2563EB!important;color:#FFFFFF!important;
+}
+html>body.light select option:disabled{color:#94A3B8!important}
 </style></head>
 <body class="dark">
 <aside class="sidebar">
