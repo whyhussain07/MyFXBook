@@ -150,3 +150,12 @@ body{background:#000}.sidebar{background:#000;border-right-color:#171719;width:5
 .page-btns button:disabled{opacity:.35}
 .pagination select{height:32px;padding:0 8px}
 @media(max-width:700px){.trades-head{padding:16px 14px 10px}.trades-actions{width:100%}.trades-actions button{flex:1;padding:0 8px;font-size:12px}.trades-search,.trade-filters{padding-left:14px;padding-right:14px}.trade-filters select{flex:1;min-width:130px}.view-menu{right:-4px;width:min(230px,84vw)}.pagination{padding:12px 14px;justify-content:center;text-align:center}.trades-empty{margin:0 14px 16px}}
+
+/* Matching sidebar icons: one size, stroke, alignment and active state */
+#nav{display:grid;gap:7px;justify-items:center}
+#nav button{width:42px;height:42px;min-height:42px;margin:0 auto;padding:0;display:grid;place-items:center;border:0;border-radius:10px;color:#A7A7AE;background:transparent;box-shadow:none;transition:background .16s ease,color .16s ease}
+#nav button:hover{background:#171719;color:#fff}
+#nav button.active{background:#0B2B57;color:#2F8CFF}
+#nav .nav-icon{width:22px;height:22px;display:grid;place-items:center;line-height:0;color:inherit}
+#nav .nav-icon svg{width:20px;height:20px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#nav button:focus-visible{outline:2px solid #2F8CFF;outline-offset:2px}
